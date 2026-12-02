@@ -1,6 +1,6 @@
 ### Gerador procedural de mapas regionais para RPG — perspectiva 2.5D
 
-O **Atlas das Terras Selvagens** é um gerador procedural de regiões para campanhas de RPG de mesa, especialmente Dungeons & Dragons. Ele cria cenários com florestas, campos, água, estradas, construções e locais de aventura, apresentados em uma perspectiva 2.5D inspirada em jogos como *Project Zomboid*.
+O **Gerador de Terrenos para RPGs** é um gerador procedural de regiões para campanhas de RPG de mesa, especialmente Dungeons & Dragons. Ele cria cenários com florestas, campos, água, estradas, construções e locais de aventura, apresentados em uma perspectiva 2.5D inspirada em jogos como *Project Zomboid*.
 
 O projeto funciona diretamente no navegador e não precisa de instalação de bibliotecas ou servidor.
 
