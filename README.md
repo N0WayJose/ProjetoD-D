@@ -4,6 +4,17 @@ O **Gerador de Terrenos para RPGs** é um gerador procedural de regiões para ca
 
 O projeto funciona diretamente no navegador e não precisa de instalação de bibliotecas ou servidor.
 
+### COLABORADORES E INTEGRANTES
+
+- José Valnei da Costa Filho
+- Bruno michell da Silva
+- Pedro Manoel
+
+### O PROBLEMA E SEUS RESULTADOS.
+
+- O projeto **Gerador de Terreno para RPGs de Mesa** tem o objetivo de solucionar a dificuldade que jogadores de RPG tem de criar mapas regionais de forma manual, um processo que pode exigir bastante tempo e trabalho para quem "mestra" um RPG. Para isso, desenvolvemos um gerador procedural capaz de criar terrenos automaticamente, distribuindo campos, florestas, rios, lagos, árvores, construções, ruínas e masmorras.
+-  Como resultado, o sistema produz mapas com perspectiva visual 2.5D, inspirado parcialmente em um dos jogos favoritos dos integrantes chamado "Project Zomboid", permitindo a personalização das configurações e a reprodução de regiões por meio de sementes numéricas. Dessa forma, o projeto oferece uma ferramenta que facilita e agiliza a criação de cenários para campanhas de RPG de mesa.
+
 ## Como abrir
 
 1. Baixe o arquivo `geradorRPG.html`.
